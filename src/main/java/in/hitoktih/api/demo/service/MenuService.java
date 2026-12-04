@@ -10,6 +10,7 @@ import java.util.Optional;
 import java.util.concurrent.atomic.AtomicLong;
 
 @Service
+// Team 01 feature simulation: prepare the starter menu for the canteen.
 public class MenuService {
 
     private final Map<Long, MenuItem> menuItems = new HashMap<>();
